@@ -15,7 +15,7 @@
 
 ## 立即游玩
 
-1. 到 **[Releases](https://github.com/lzp456789/qintang-campus/releases/tag/v1.0.0)** 下载并重命名 Release 中的 `qintang-campus-1.0.0.html` 为 `覃塘高中·自由漫游.html`（约 105 MB，**单文件、纯离线**）；也可从仓库直接下载同名 HTML（Git LFS）。
+1. 到 **[Releases](https://github.com/lzp456789/qintang-campus/releases/latest)** 下载 Release 中的 `qintang-campus-1.0.0.html`（第一版，约 105 MB）或 `qintang-campus-2.0.0.html`（第二版，约 108 MB），按需重命名为 `覃塘高中·自由漫游.html`；也可从仓库直接下载同名 HTML（Git LFS，当前为第二版）。
 2. 在电脑上用 **Chrome / Edge** 打开（首次加载约 5–20 秒，等它读完 100 MB）。
 3. 开始页选 **豆包追逐 / 僵尸挑战 / 自由漫游**。
 
